@@ -1,0 +1,41 @@
+[project]
+name = "pid-query-system"
+version = "0.1.0"
+description = "P&ID Query System - Extract and query piping diagrams"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic",
+    "python-dotenv",
+    "rapidfuzz",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "basedpyright",
+    "vulture",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+]
+ignore = [
+    "E501",  # line too long (handled by formatter)
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.basedpyright]
+pythonVersion = "3.14"
+typeCheckingMode = "standard"

@@ -1,0 +1,40 @@
+{
+  "_comment": "Ground truth for FIT 22-7136 - Condensate 2 Phase Separator",
+
+  "drawing_id": "FIT 22-7136",
+  "title": "CONDENSATE 2 PHASE SEPARATOR",
+
+  "equipment": [
+    {"tag": "V-730", "type": "vessel", "names": ["Condensate 2 Phase Separator"], "attributes": {"design_pressure": "250 PSIG", "design_temperature": "200°F", "operating_pressure": "125 PSIG"}},
+    {"tag": "LI-730", "type": "instrument", "names": ["Level Indicator"]},
+    {"tag": "LT-730", "type": "instrument", "names": ["Level Transmitter"]},
+    {"tag": "LC-730", "type": "instrument", "names": ["Level Controller"]},
+    {"tag": "LCV-730", "type": "valve", "names": ["Level Control Valve"]},
+    {"tag": "LG-730", "type": "instrument", "names": ["Level Gauge"]},
+    {"tag": "LSH-730", "type": "instrument", "names": ["Level Switch High"]},
+    {"tag": "LSL-730", "type": "instrument", "names": ["Level Switch Low"]},
+    {"tag": "PI-730A", "type": "instrument", "names": ["Pressure Indicator A"]},
+    {"tag": "PI-730B", "type": "instrument", "names": ["Pressure Indicator B"]},
+    {"tag": "TI-730", "type": "instrument", "names": ["Temperature Indicator"]},
+    {"tag": "PSV-730A", "type": "valve", "names": ["Pressure Safety Valve A"], "attributes": {"set_pressure": "200 PSIG"}},
+    {"tag": "PSV-730B", "type": "valve", "names": ["Pressure Safety Valve B"], "attributes": {"set_pressure": "200 PSIG"}},
+    {"tag": "FI-730", "type": "instrument", "names": ["Flow Indicator"]},
+    {"tag": "PDI-730", "type": "instrument", "names": ["Pressure Differential Indicator"]}
+  ],
+
+  "connections": [
+    {"from": "V-730", "to": "LI-730", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "LT-730", "type": "process", "relation": "measurement"},
+    {"from": "LT-730", "to": "LC-730", "type": "instrument", "relation": "signal"},
+    {"from": "LC-730", "to": "LCV-730", "type": "instrument", "relation": "control"},
+    {"from": "V-730", "to": "LCV-730", "type": "process", "relation": "outlet"},
+    {"from": "V-730", "to": "LG-730", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "LSH-730", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "LSL-730", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "PI-730A", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "PI-730B", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "TI-730", "type": "process", "relation": "measurement"},
+    {"from": "V-730", "to": "PSV-730A", "type": "process", "relation": "relief"},
+    {"from": "V-730", "to": "PSV-730B", "type": "process", "relation": "relief"}
+  ]
+}

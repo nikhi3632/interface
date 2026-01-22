@@ -1,0 +1,226 @@
+{
+  "drawing_id": "FIT 22-7126",
+  "revision": "A",
+  "title": "MARCELLUS SHALE DEVELOPMENT MAJORSVILLE CGP PIPING & INSTRUMENTATION DIAGRAM CONDENSATE 2-PHASE SEPARATOR",
+  "extracted_at": "2026-01-22T16:33:18.397760",
+  "image_path": "image.png",
+  "equipment": [
+    {
+      "tag": "V-730",
+      "type": "vessel",
+      "names": [
+        "CONDENSATE 2-PHASE SEPARATOR"
+      ],
+      "attributes": {
+        "design_pressure": "1440 PSIG",
+        "design_temperature": "100\u00b0F",
+        "operating_pressure": "250 PSIG",
+        "operating_temperature": "80\u00b0F",
+        "relief_set": "52 PSIG"
+      },
+      "confidence": 0.95,
+      "verified": true
+    },
+    {
+      "tag": "PI-730",
+      "type": "PI",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "LI-730",
+      "type": "LI",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "TI-730",
+      "type": "TI",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "LSH-730",
+      "type": "LSH",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "LSL-730",
+      "type": "LSL",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "PSV-730",
+      "type": "PSV",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "LCV-730",
+      "type": "LCV",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    },
+    {
+      "tag": "Multiple Hand Valves",
+      "type": "Hand Valve",
+      "names": [],
+      "attributes": {},
+      "confidence": 0.7,
+      "added_in_verification": true
+    }
+  ],
+  "connections": [
+    {
+      "from": "4\"-HC-2903",
+      "to": "V-730",
+      "type": "process",
+      "relation": "inlet",
+      "line_number": "4\"-HC-2903",
+      "confidence": 0.9
+    },
+    {
+      "from": "V-730",
+      "to": "4\"-HC-2904",
+      "type": "process",
+      "relation": "outlet",
+      "line_number": "4\"-HC-2904",
+      "confidence": 0.9
+    },
+    {
+      "from": "V-730",
+      "to": "2\"-HC-2905",
+      "type": "process",
+      "relation": "outlet",
+      "line_number": "2\"-HC-2905",
+      "confidence": 0.9
+    },
+    {
+      "from": "V-730",
+      "to": "1\"-DR-2906",
+      "type": "process",
+      "relation": "outlet",
+      "line_number": "1\"-DR-2906",
+      "confidence": 0.85
+    },
+    {
+      "from": "3/4\"-IA-2907",
+      "to": "V-730",
+      "type": "process",
+      "relation": "inlet",
+      "line_number": "3/4\"-IA-2907",
+      "confidence": 0.85
+    },
+    {
+      "from": "PI-730A",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.9
+    },
+    {
+      "from": "PI-730B",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.9
+    },
+    {
+      "from": "LI-730A",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.9
+    },
+    {
+      "from": "LI-730B",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.9
+    },
+    {
+      "from": "PSV-730A",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "relief",
+      "confidence": 0.9
+    },
+    {
+      "from": "LSH-730A",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.85
+    },
+    {
+      "from": "LSL-730A",
+      "to": "V-730",
+      "type": "instrument",
+      "relation": "measurement",
+      "confidence": 0.85
+    }
+  ],
+  "lines": [
+    {
+      "line_number": "4\"-HC-2903",
+      "size": "4\"",
+      "service": "HC",
+      "from_equipment": "<UNKNOWN>",
+      "to_equipment": "V-730",
+      "from_drawing": "FROM DEHYDRATOR V-720",
+      "confidence": 0.9
+    },
+    {
+      "line_number": "4\"-HC-2904",
+      "size": "4\"",
+      "service": "HC",
+      "from_equipment": "V-730",
+      "to_equipment": "<UNKNOWN>",
+      "to_drawing": "TO GAS METERING",
+      "confidence": 0.9
+    },
+    {
+      "line_number": "2\"-HC-2905",
+      "size": "2\"",
+      "service": "HC",
+      "from_equipment": "V-730",
+      "to_equipment": "<UNKNOWN>",
+      "to_drawing": "TO CONDENSATE METERING",
+      "confidence": 0.9
+    },
+    {
+      "line_number": "1\"-DR-2906",
+      "size": "1\"",
+      "service": "DR",
+      "from_equipment": "V-730",
+      "to_equipment": "<UNKNOWN>",
+      "confidence": 0.85
+    },
+    {
+      "line_number": "3/4\"-IA-2907",
+      "size": "3/4\"",
+      "service": "IA",
+      "from_equipment": "<UNKNOWN>",
+      "to_equipment": "V-730",
+      "confidence": 0.85
+    }
+  ],
+  "avg_confidence": 0.8288461538461539
+}

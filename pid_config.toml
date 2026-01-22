@@ -1,0 +1,61 @@
+# P&ID Query System Configuration
+
+[model]
+name = "claude-sonnet-4-20250514"
+max_tokens_extract = 6000
+max_tokens_verify = 2000
+
+[paths]
+extractions_dir = "extractions"
+ground_truth_dir = "ground_truth"
+
+[matching]
+tag_threshold = 85      # Fuzzy match threshold for equipment tags
+value_threshold = 80    # Fuzzy match threshold for attribute values
+
+[metrics]
+# Weights for weighted score (must sum to 1.0)
+weight_equipment = 0.25
+weight_attributes = 0.25
+weight_connections = 0.50
+
+# Quality thresholds
+threshold_excellent = 0.90
+threshold_good = 0.80
+threshold_acceptable = 0.65
+
+# ISA-5.1 P&ID Tag Conventions (extend or override defaults)
+[isa.variables]
+L = "level"
+P = "pressure"
+T = "temperature"
+F = "flow"
+A = "analysis"
+D = "density"
+H = "hand"
+S = "speed"
+W = "weight"
+
+[isa.functions]
+I = "indicator"
+C = "controller"
+T = "transmitter"
+V = "valve"
+S = "switch"
+A = "alarm"
+H = "high"
+L = "low"
+G = "gauge"
+R = "recorder"
+E = "element"
+
+[isa.equipment_prefixes]
+V = "vessel"
+P = "pump"
+E = "exchanger"
+C = "compressor"
+T = "tank"
+R = "reactor"
+D = "drum"
+K = "compressor"
+F = "filter"
