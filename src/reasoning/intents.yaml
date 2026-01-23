@@ -1,0 +1,217 @@
+# Intent Classification Configuration
+# Add examples here to improve accuracy - no code changes needed
+
+intents:
+  ATTRIBUTE_LOOKUP:
+    examples:
+      - "design pressure of {tag}"
+      - "what is the design pressure of {tag}"
+      - "design temperature of {tag}"
+      - "operating pressure of {tag}"
+      - "operating temperature of {tag}"
+      - "set pressure of {tag}"
+      - "setpoint of {tag}"
+      - "capacity of {tag}"
+      - "flow rate of {tag}"
+      - "pressure of {tag}"
+      - "temperature of {tag}"
+      - "what is the temperature"
+      - "show me the pressure rating"
+
+  UPSTREAM_TRACE:
+    examples:
+      - "what feeds {tag}"
+      - "what goes into {tag}"
+      - "what flows into {tag}"
+      - "upstream of {tag}"
+      - "{tag} inlet"
+      - "{tag} source"
+      - "what comes before {tag}"
+      - "input to {tag}"
+      - "feed to {tag}"
+
+  DOWNSTREAM_TRACE:
+    examples:
+      - "where does {tag} go"
+      - "what does {tag} feed"
+      - "{tag} outlet"
+      - "{tag} downstream"
+      - "downstream of {tag}"
+      - "where does {tag} discharge"
+      - "output from {tag}"
+      - "{tag} destination"
+      - "what comes after {tag}"
+
+  INSTRUMENTS:
+    examples:
+      - "instruments on {tag}"
+      - "what instruments on {tag}"
+      - "sensors on {tag}"
+      - "{tag} sensors"
+      - "transmitters on {tag}"
+      - "{tag} instrumentation"
+      - "what measures {tag}"
+      - "list instruments for {tag}"
+      - "show instruments"
+
+  EQUIPMENT_INFO:
+    examples:
+      - "describe {tag}"
+      - "tell me about {tag}"
+      - "what is {tag}"
+      - "{tag} info"
+      - "{tag} details"
+      - "information about {tag}"
+      - "show {tag}"
+
+  CONTROL_LOOPS:
+    examples:
+      - "control loops on {tag}"
+      - "loops on {tag}"
+      - "{tag} control loops"
+      - "how is level controlled on {tag}"
+      - "how is pressure controlled on {tag}"
+      - "how is temperature controlled on {tag}"
+      - "how is flow controlled on {tag}"
+      - "what controls {tag}"
+      - "{tag} level control"
+      - "{tag} control system"
+
+  PATH_FIND:
+    examples:
+      - "path from {tag} to {tag2}"
+      - "trace from {tag} to {tag2}"
+      - "connection between {tag} and {tag2}"
+      - "how is {tag} connected to {tag2}"
+      - "route from {tag} to {tag2}"
+
+  LINES_FOR_EQUIPMENT:
+    examples:
+      - "lines on {tag}"
+      - "lines connected to {tag}"
+      - "piping on {tag}"
+      - "{tag} lines"
+      - "pipes connected to {tag}"
+      - "what lines connect to {tag}"
+
+  LINES_BY_SERVICE:
+    examples:
+      - "HC lines"
+      - "CW lines"
+      - "steam lines"
+      - "hydrocarbon piping"
+      - "cooling water lines"
+      - "show all HC service lines"
+      - "nitrogen lines"
+      - "instrument air lines"
+
+  LINE_INFO:
+    examples:
+      - "line {line} info"
+      - "describe line {line}"
+      - "what is line {line}"
+      - "details of line {line}"
+
+  OVERPRESSURE_PROTECTION:
+    examples:
+      - "what protects {tag} from overpressure"
+      - "overpressure protection for {tag}"
+      - "PSV for {tag}"
+      - "relief valve on {tag}"
+      - "safety valve for {tag}"
+      - "{tag} pressure relief"
+      - "how is {tag} protected"
+      - "what PSV protects {tag}"
+      - "{tag} safety device"
+
+  RELIEF_PATH:
+    examples:
+      - "relief path from {tag}"
+      - "where does {tag} relief go"
+      - "{tag} relief destination"
+      - "relief discharge from {tag}"
+      - "PSV discharge path"
+      - "where does relief go"
+
+  FAILURE_IMPACT:
+    examples:
+      - "what happens if {tag} fails"
+      - "impact of {tag} failure"
+      - "{tag} failure consequences"
+      - "what if {tag} breaks"
+      - "failure mode of {tag}"
+      - "{tag} failure impact"
+      - "consequence of {tag} failure"
+
+  COMPLIANCE_RELIEF:
+    examples:
+      - "do all vessels have relief"
+      - "do all vessels have PSVs"
+      - "check relief compliance"
+      - "relief valve compliance"
+      - "all equipment protected"
+      - "vessels have pressure relief"
+
+  UNPROTECTED_EQUIPMENT:
+    examples:
+      - "unprotected vessels"
+      - "unprotected equipment"
+      - "equipment without protection"
+      - "vessels lacking relief"
+      - "missing relief devices"
+      - "what lacks protection"
+
+  COMPLIANCE_REDUNDANCY:
+    examples:
+      - "instruments without redundancy"
+      - "sensors without redundancy"
+      - "redundancy check"
+      - "single point of failure"
+      - "SPOF analysis"
+      - "check instrument redundancy"
+
+  RELATED_EQUIPMENT:
+    examples:
+      - "equipment related to {tag}"
+      - "nearby equipment to {tag}"
+      - "what is around {tag}"
+      - "associated equipment for {tag}"
+      - "{tag} neighbors"
+
+# Attribute extraction patterns
+attributes:
+  design_pressure:
+    - "design pressure"
+    - "design press"
+  design_temperature:
+    - "design temperature"
+    - "design temp"
+  operating_pressure:
+    - "operating pressure"
+    - "op pressure"
+  operating_temperature:
+    - "operating temperature"
+    - "operating temp"
+    - "op temp"
+  set_pressure:
+    - "set pressure"
+    - "setpoint"
+    - "relief set"
+  capacity:
+    - "capacity"
+    - "volume"
+  flow_rate:
+    - "flow rate"
+    - "flow"
+  size:
+    - "size"
+
+# Service codes for line queries
+service_codes:
+  HC: ["hc", "hydrocarbon"]
+  CW: ["cw", "cooling water", "cooling"]
+  ST: ["st", "steam"]
+  BFW: ["bfw", "boiler feed"]
+  IA: ["ia", "instrument air"]
+  N2: ["n2", "nitrogen"]
+  FG: ["fg", "fuel gas"]
